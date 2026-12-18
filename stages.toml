@@ -1,0 +1,22 @@
+# The stages of a research work (RULES.md, STG1), read by the build of each work to state
+# its status (STA2). Each stage has a label and a sentence; the build adds the version of the
+# work and a link to the rules at the version followed ([links] rules, where {conventions}
+# is that version, without the "v").
+
+[links]
+rules = "https://github.com/oresearchlab/conventions/blob/v{conventions}/RULES.md"
+
+[stage.development]
+when = "a build that is not made from a version tag"
+label = "Development build"
+text = "Not a released version: it may be incomplete or inconsistent, and is never published."
+
+[stage.working]
+when = "a version 0.x.y"
+label = "Working version"
+text = "Self-contained and consistent, but only partly reviewed by the author: statements, proofs and references may still contain errors."
+
+[stage.reviewed]
+when = "a version 1.0.0 or later"
+label = "Reviewed version"
+text = "Every published section has been reviewed by the author."
