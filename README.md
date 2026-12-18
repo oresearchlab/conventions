@@ -4,9 +4,9 @@ The conventions of the research works of [oresearchlab](https://github.com/orese
 
 | Repository | Question it answers |
 | --- | --- |
-| [ocots-agents-rules](https://github.com/ocots/ocots-agents-rules) | how do we work in any repository: language, branches, pull requests, licenses, shared pieces? |
+| [agent-rules](https://github.com/ocots/agent-rules) | how do we work in any repository: language, branches, pull requests, licenses, shared pieces? |
 | `conventions` (here) | what does a version of a research work promise: versions, stages, review, statement on AI, publication? |
-| [ocots-latex-template](https://github.com/ocots/ocots-latex-template), [ocots-style](https://github.com/ocots/ocots-style) | how is it composed and styled? |
+| [latex-template](https://github.com/ocots/latex-template), [design-tokens](https://github.com/ocots/design-tokens) | how is it composed and styled? |
 
 ## In a work
 
@@ -30,12 +30,12 @@ Its build checks that the declaration and the pinned tag agree, and states the s
 The `AGENTS.md` of the work points to these rules next to the shared ones:
 
 ```markdown
-The shared rules are in `rules/RULES.md` (ocots-agents-rules) and the conventions of research works in `conventions/RULES.md`: read both first.
+The shared rules are in `rules/RULES.md` (agent-rules) and the conventions of research works in `conventions/RULES.md`: read both first.
 ```
 
 ## Versions
 
-SemVer, read from the side of a work: see the end of [`RULES.md`](RULES.md). The changes are in [`CHANGELOG.md`](CHANGELOG.md); a pushed tag creates the GitHub release with its section as notes.
+SemVer, read from the side of a work: see the end of [`RULES.md`](RULES.md). The changes are in [`CHANGELOG.md`](CHANGELOG.md); merging the pull request that turns its section "Unreleased" into `## vX.Y.Z — YYYY-MM-DD` tags the version and creates its GitHub release, with that section as notes.
 
 ## License
 

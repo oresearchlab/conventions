@@ -2,7 +2,7 @@
 
 What a research work of [oresearchlab](https://github.com/oresearchlab) promises its readers, version after version: how it is versioned, what each stage guarantees, how its review and its use of AI are stated, how it is published. They apply to every work of the organisation (article, book, lecture notes published as research), for the author and for agents.
 
-How to work in a repository (language, branches, commits, pull requests, licenses, shared pieces) is not here: it is in the shared rules, [ocots-agents-rules](https://github.com/ocots/ocots-agents-rules), which every work follows too. These conventions cite them instead of restating them.
+How to work in a repository (language, branches, commits, pull requests, licenses, shared pieces) is not here: it is in the shared rules, [agent-rules](https://github.com/ocots/agent-rules), which every work follows too. These conventions cite them instead of restating them.
 
 Every rule has a stable identifier (`VER2`, `STA1`): cite it rather than copy it.
 
@@ -12,7 +12,7 @@ Every rule has a stable identifier (`VER2`, `STA1`): cite it rather than copy it
 
 - **REPO1. Two repositories.** A work has a private repository `<name>.dev`, where it is written (the single source and its tools), and a public one `<name>`, its showcase. The public repository receives only what the publication tool puts there, by pull request: nothing is written in it by hand.
 - **REPO2. What is public.** The public repository holds what a reader needs to read, check and reproduce the work: a README, the PDF, the site and the slides, the code, the data and the formal proofs. The sources of the text, the views and the tools stay in `.dev`.
-- **REPO3. These conventions are pinned.** A work includes this repository as the submodule `conventions/`, pinned on a tag, as every shared piece (ocots-agents-rules, *Principles*).
+- **REPO3. These conventions are pinned.** A work includes this repository as the submodule `conventions/`, pinned on a tag, as every shared piece (agent-rules, *Principles*).
 
 ## Versions (`VER`)
 
@@ -54,10 +54,10 @@ The stage of a build is computed from its version; [`stages.toml`](stages.toml) 
 - **PUB1. A versioned site.** The site keeps every released version at `/vX.Y.Z/`, plus `/latest/`, with a selector of versions in its bar.
 - **PUB2. Identifiers.** A working version has no DOI: its tag and its versioned site identify it. From `1.0.0`, every version gets a Zenodo DOI (the concept DOI and the version DOI are printed in the PDF), and the PDF is deposited on HAL at `1.0.0` and at every major version.
 - **PUB3. Metadata written once.** Title, authors, ORCID, affiliations, keywords and abstract are written once in the work; they feed the PDF, the site, the README, `CITATION.cff`, Zenodo and HAL.
-- **PUB4. Licenses.** As in ocots-agents-rules (*Licenses*): the content under CC BY 4.0, the code and the data under MIT; the README of the public repository says which part is under which.
+- **PUB4. Licenses.** As in agent-rules (*Licenses*): the content under CC BY 4.0, the code and the data under MIT; the README of the public repository says which part is under which.
 
 ---
 
 ## Versions of these conventions
 
-[SemVer](https://semver.org/), as every shared piece (ocots-agents-rules, *Versions of a shared piece*), read from the side of a work: **major** when a work must change to keep following them (a rule removed, or changed in meaning); **minor** when a rule or a stage is added, or the sentence of a stage changes; **patch** for wording. A work moves its pin in a commit of its own, after checking that it follows the new version.
+[SemVer](https://semver.org/), as every shared piece (agent-rules, *Versions of a shared piece*), read from the side of a work: **major** when a work must change to keep following them (a rule removed, or changed in meaning); **minor** when a rule or a stage is added, or the sentence of a stage changes; **patch** for wording. A work moves its pin in a commit of its own, after checking that it follows the new version.
