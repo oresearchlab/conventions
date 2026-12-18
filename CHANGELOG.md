@@ -1,6 +1,6 @@
 # Changelog
 
-One section per version, the most recent first. The section "Unreleased" collects the changes of the pull requests; it becomes a version when the tag is pushed.
+One section per version, the most recent first. The section "Unreleased" collects the changes of the pull requests; it becomes `## vX.Y.Z — YYYY-MM-DD` in the pull request that releases the version, and merging that pull request tags it.
 
 ---
 
