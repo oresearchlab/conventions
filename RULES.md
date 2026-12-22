@@ -16,7 +16,7 @@ Every rule has a stable identifier (`VER2`, `STA1`): cite it rather than copy it
 ## Repositories (`REPO`)
 
 - **REPO1. Two repositories.** A work has a private repository `<name>.dev`, where it is written (the single source and its tools), and a public one `<name>`, its showcase. The public repository receives only what the publication tool puts there, by pull request: nothing is written in it by hand.
-- **REPO2. What is public.** The public repository holds what a reader needs to read, check and reproduce the work: a README, the page `REPRODUCE.md` and its script (`RPR1`, `RPR2`), the PDF, the site and the slides, the code, the data and the formal proofs. The sources of the text, the views and the tools stay in `.dev`.
+- **REPO2. What is public.** The public repository holds what a reader needs to read, check and reproduce the work: a README, the page `REPRODUCE.md` and its script (`RPR1`, `RPR2`), the PDF, the site and the slides, the code, the data and the formal proofs. The sources of the text, the views and the tools stay in `.dev`: the text is whole in the PDF and on the site (`OPN5`).
 - **REPO3. These conventions are pinned.** A work includes this repository as the submodule `conventions/`, pinned on a tag, as every shared piece (agent-rules, *Principles*).
 
 ## Versions (`VER`)
