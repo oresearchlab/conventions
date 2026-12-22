@@ -8,10 +8,15 @@ Every rule has a stable identifier (`VER2`, `STA1`): cite it rather than copy it
 
 ---
 
+## Openness (`OPEN`)
+
+- **OPEN1. An open project, not a frozen article.** A work follows the shared rules on [open documents](https://github.com/ocots/agent-rules/blob/main/open-documents.md): what it says of its checks (`OPN`), its formal proofs (`FRM`), how a reader reproduces it (`RPR`), how they contribute (`CTB`).
+- **OPEN2. An article in a journal is one version of the work.** It names the version it comes from, and that version links to it. The work goes on after it.
+
 ## Repositories (`REPO`)
 
 - **REPO1. Two repositories.** A work has a private repository `<name>.dev`, where it is written (the single source and its tools), and a public one `<name>`, its showcase. The public repository receives only what the publication tool puts there, by pull request: nothing is written in it by hand.
-- **REPO2. What is public.** The public repository holds what a reader needs to read, check and reproduce the work: a README, the PDF, the site and the slides, the code, the data and the formal proofs. The sources of the text, the views and the tools stay in `.dev`.
+- **REPO2. What is public.** The public repository holds what a reader needs to read, check and reproduce the work: a README, the page `REPRODUCE.md` and its script (`RPR1`, `RPR2`), the PDF, the site and the slides, the code, the data and the formal proofs. The sources of the text, the views and the tools stay in `.dev`.
 - **REPO3. These conventions are pinned.** A work includes this repository as the submodule `conventions/`, pinned on a tag, as every shared piece (agent-rules, *Principles*).
 
 ## Versions (`VER`)
@@ -38,6 +43,7 @@ The stage of a build is computed from its version; [`stages.toml`](stages.toml) 
 
 - **REV1. Recorded per section.** The author's review is recorded per section, with the date and what was reviewed (a fingerprint of the content). A section changed since its review is no longer reviewed: the status is computed, never kept by hand.
 - **REV2. Only the author reviews.** Only the author marks a section as reviewed. An agent may prepare a review (a list of points, a diff since the last one); it never records one.
+- **REV3. The review is about the text.** It does not cover the formal statements (Lean) linked to a section, unless the record says so: whether they say the same as the text is checked by other means (`FRM2`), and any reader can take part.
 
 ## Status (`STA`)
 
