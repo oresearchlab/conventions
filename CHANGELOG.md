@@ -4,6 +4,19 @@ One section per version, the most recent first. The section "Unreleased" collect
 
 ---
 
+## Unreleased
+
+### Added
+
+- `OPEN1`, `OPEN2`: a work is an open and reproducible project that evolves; it follows the shared rules on open documents of agent-rules, and an article in a journal is one of its versions.
+- `REV3`: the author's review is about the text, not about the formal statements, unless it says so.
+
+### Changed
+
+- `REPO2`: the public repository also holds `REPRODUCE.md` and its script.
+
+---
+
 ## v0.1.0 — 2026-12-18
 
 ### Added
